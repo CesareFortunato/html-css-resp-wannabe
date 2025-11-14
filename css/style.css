@@ -111,6 +111,7 @@ img {
 .why-us {
     margin-bottom: 3rem;
 }
+
 .why-us .col-left {
     width: 40%;
 }
@@ -129,10 +130,46 @@ img {
  ************************************************/
 
 
- /* 768px responsive */
+/* 768px responsive */
 
- @media screen and (max-width: 768px) {
-     .container{
-       width: 90%
-    } 
- }
+@media screen and (max-width: 768px) {
+    .container {
+        width: 90%
+    }
+}
+
+
+/* 480 px responsive */
+
+@media screen and (max-width: 480px) {
+    .row {
+        width: 100%;
+        display: block;
+        margin: 0 auto;
+    }
+
+    .col {
+        width: 100%;
+        margin: 0 auto;
+        padding-left: 0;
+        padding-right: 0;
+        margin-bottom: 50px;
+    }
+
+    .lessons .col img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .steps .col img {
+    height: auto;
+    max-width: 100%;
+    margin-bottom: 1rem;
+}
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+}
